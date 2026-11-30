@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>WORM WARS: FRUIT FRENZY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="vignette"></div>
+<header><div class="brand">WORM<span>WARS</span><small>FRUIT FRENZY</small></div><div class="topright"><span id="arenaName">APPLE PIT</span><span id="netStatus">OFFLINE · BOTS</span></div></header>
+<section id="menu" class="panel">
+  <div class="eyebrow">UNDERGROUND CREATURE COMBAT LEAGUE</div>
+  <h1>WORM<br><em>WARS</em></h1>
+  <p class="subtitle">Schleim. Samen. Säure. Absolute Fruchtkatastrophe.</p>
+  <div class="menu-grid">
+    <label>ARENA<select id="arenaSelect"><option value="apple">Apple Pit</option><option value="pear">Pear Rotunda</option><option value="watermelon">Melon Mire</option><option value="orange">Citrus Core</option></select></label>
+    <label>WURM-SKIN<select id="skinSelect"><option value="moss">Moss Gobbler</option><option value="maggot">Pale Grub</option><option value="ember">Ember Eel</option><option value="toxic">Toxic Ooze</option><option value="royal">Royal Rot</option><option value="berry">Blueberry Bruiser</option></select></label>
+    <label>BOTS<select id="botSelect"><option>4</option><option selected>6</option><option>8</option><option>10</option></select></label>
+  </div>
+  <div class="menu-actions"><button id="playBtn">ENTER THE PIT ↗</button><button id="howBtn" class="secondary">HOW TO PLAY</button></div>
+  <div id="howto" class="howto hidden">WASD bewegen · Maus zielen · Linksklick feuern · Shift sprinten · E Waffe aufnehmen · 1/2/3 Waffen wechseln · ESC Pause.<br>Auf iPad: linker Stick bewegen, rechte Seite zum Zielen ziehen, FIRE gedrückt halten.</div>
+  <div class="menu-foot">SINGLE PLAYER VS BOTS <span>•</span> ONLINE ROOM (BETA) <span>•</span> BUILT FOR CHAOS</div>
+</section>
+<section id="pause" class="panel hidden"><div class="eyebrow">TEMPORARY PEACE</div><h2>PAUSED</h2><button id="resumeBtn">BACK TO THE MESS</button></section>
+<section id="end" class="panel hidden"><div class="eyebrow">MATCH REPORT</div><h2 id="endTitle">PIT CHAMPION</h2><p id="endStats"></p><button id="againBtn">RUN IT BACK</button></section>
+<div id="hud" class="hidden">
+ <div class="hud-left"><div class="stat"><small>HEALTH</small><div class="bar"><i id="healthBar"></i></div><b id="healthText">100</b></div><div class="stat"><small>SLIME JUICE</small><div class="bar blue"><i id="energyBar"></i></div></div></div>
+ <div class="crosshair"><i></i><b></b></div>
+ <div class="hud-right"><div id="weaponName">PEA POPPER</div><div id="ammo">∞</div><div id="score">0 PTS</div><div id="kills">0 TAKEDOWNS</div></div>
+ <div id="feed"></div><div id="mobileControls"><div id="stick"><div id="stickNub"></div></div><div id="fireTouch">FIRE</div></div>
+ <div id="pickupHint">E · PICK UP</div>
+</div>
+<div id="lobby" class="hidden"><input id="roomInput" maxlength="12" placeholder="ROOM CODE"><button id="joinBtn">JOIN ONLINE</button></div>
+<div id="scoreboard" class="hidden"></div>
+<script type="module" src="game.js"></script>
+</body></html>
