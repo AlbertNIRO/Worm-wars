@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>WORM WARS — Phase 1 Gameplay Build</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="world"></div><div class="grain"></div>
+<header><div class="logo">WORM<span>WARS</span><small>FRUIT FRENZY / PRE-ALPHA</small></div><div class="arena-tag" id="arenaTag">APPLE PIT</div></header>
+<section class="screen" id="mainMenu">
+ <div class="kicker">UNDERGROUND CREATURE COMBAT LEAGUE</div><h1>WORM<br><i>WARS</i></h1>
+ <p class="lead">A fruit-fueled creature combat experiment.</p>
+ <div class="setup">
+  <label>GAME MODE<select id="mode"><option value="ffa">FREE-FOR-ALL</option><option value="survival">SURVIVAL</option></select></label>
+  <label>ARENA<select id="arena"><option value="apple">APPLE PIT</option><option value="pear">PEAR ROTUNDA</option><option value="melon">MELON MIRE</option><option value="orange">CITRUS CORE</option></select></label>
+  <label>WORM SKIN<select id="skin"><option value="moss">MOSS GOBBLER</option><option value="pale">PALE GRUB</option><option value="rust">RUST CRAWLER</option><option value="toxic">TOXIC OOZE</option><option value="violet">VIOLET ROT</option><option value="blue">BLUEBERRY BRUISER</option></select></label>
+  <label>BOT COUNT<select id="bots"><option>3</option><option selected>5</option><option>7</option><option>9</option></select></label>
+ </div>
+ <button id="start">ENTER THE PIT ↗</button><button class="outline" id="controlsBtn">CONTROLS</button>
+ <div id="controlsHelp" class="help hidden">WASD / arrows: move · Mouse: aim camera · Left click: fire · Shift: sprint · R: reload · E: pick up · 1–4: switch weapon · ESC: pause<br>Touch: left stick to move, drag right side to turn, FIRE button to shoot.</div>
+ <footer>LOCAL MATCH · BOTS · WEAPON PICKUPS · ROUND SYSTEM</footer>
+</section>
+<section class="screen hidden" id="pauseMenu"><div class="kicker">MATCH SUSPENDED</div><h2>PAUSED</h2><button id="resume">RETURN TO MATCH</button><button class="outline" id="quit">QUIT TO MENU</button></section>
+<section class="screen hidden" id="result"><div class="kicker">MATCH REPORT</div><h2 id="resultTitle">MATCH OVER</h2><p id="resultText"></p><button id="rematch">PLAY AGAIN</button><button class="outline" id="menuBtn">MAIN MENU</button></section>
+<div id="hud" class="hidden">
+ <div class="leftHud"><div class="label">VITALITY <b id="hpNum">100</b></div><div class="meter"><i id="hpBar"></i></div><div class="label second">STAMINA <b id="stNum">100</b></div><div class="meter stamina"><i id="stBar"></i></div></div>
+ <div class="reticle"><i></i><b></b></div>
+ <div class="rightHud"><div id="weapon">SEEDBURST</div><div id="ammo">24 / 24</div><div id="frag">0 ELIMINATIONS</div><div id="points">0 SCORE</div></div>
+ <div id="killfeed"></div><div id="roundInfo">ROUND 1</div>
+ <div id="mobile"><div id="stick"><div id="nub"></div></div><button id="fire">FIRE</button><button id="reloadTouch">↻</button></div>
+ <div id="pickup">E · PICK UP WEAPON</div>
+</div>
+<div id="board" class="hidden"></div>
+<script type="module" src="game.js"></script>
+</body></html>
